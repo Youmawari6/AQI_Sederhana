@@ -1,4 +1,4 @@
-"""Fitur 1: Cek kualitas udara kota."""
+Fitur 1: Cek kualitas udara kota.
 from inti.data import KOTA
 from inti.tampilan import pilih, tampil_hasil_ispu
 from inti.hitung import data_kota
