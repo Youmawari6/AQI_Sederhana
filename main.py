@@ -1,11 +1,9 @@
-"""
-Sistem Analisis Kualitas Udara (ISPU) & Jejak Karbon Harian
-Jalankan dengan: python main.py
-"""
+"""file utama Sistem Analisis Kualitas Udara (ISPU) & Jejak Karbon Harian"""
+
 from fitur import cek_kota, hitung_manual, panduan_masker, jejak_karbon, ranking, statistik, tips
 from inti.tampilan import input_angka
 
-# Setiap fitur adalah satu file yang punya JUDUL dan fungsi jalankan()
+# Dictionory untuk memanggil output fitur
 MENU = {
     1: (cek_kota.JUDUL, cek_kota.jalankan),
     2: (hitung_manual.JUDUL, hitung_manual.jalankan),

@@ -1,4 +1,4 @@
-"""Penyimpanan riwayat ke file JSON."""
+# Penyimpanan riwayat input ke file JSON
 import json
 from datetime import datetime
 
@@ -11,7 +11,6 @@ def muat_riwayat():
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return []
-
 
 def simpan_riwayat(jenis, label, nilai, kategori):
     data = muat_riwayat()

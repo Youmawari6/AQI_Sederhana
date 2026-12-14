@@ -1,4 +1,4 @@
-"""Semua rumus perhitungan."""
+""" rumus perhitungan."""
 import random
 from datetime import date
 
@@ -52,7 +52,7 @@ def rating_karbon(total):
 
 
 def data_kota(nama):
-    """Data simulasi: nilai dasar x faktor acak 0,85-1,15 (sama sepanjang hari)."""
+#Data simulasi: nilai dasar x faktor acak 0,85-1,15 
     acak = random.Random(nama + str(date.today()))
     nilai = [round(v * acak.uniform(0.85, 1.15), 1) for v in KOTA[nama]]
     return dict(zip(BATAS_POLUTAN, nilai))

@@ -1,5 +1,4 @@
-"""Data dan konstanta program."""
-
+# data dan parameter indeks
 INDEKS_BATAS = [50, 100, 200, 300, 500]
 BATAS_POLUTAN = {
     "PM2.5": [15.5, 55.4, 150.4, 250.4, 500],
@@ -9,7 +8,8 @@ BATAS_POLUTAN = {
     "O3":    [120, 235, 400, 800, 1000],
     "NO2":   [80, 200, 1130, 2260, 3000],
 }
-# (batas atas, nama, dampak, masker)
+
+# indeks batas atas-bawah, keterangan, dampak, perlu masker tidak
 KATEGORI = [
     (50,  "BAIK",               "Udara bersih, aman untuk aktivitas luar.",   "Tidak perlu masker."),
     (100, "SEDANG",             "Bisa mengganggu kelompok sangat sensitif.",   "Kelompok sensitif disarankan bermasker."),
@@ -19,22 +19,25 @@ KATEGORI = [
 ]
 FAKTOR_TRANSPORT = {"Motor": 0.103, "Mobil bensin": 0.192, "Ojek online": 0.103,
                     "Bus/angkot": 0.089, "KRL/MRT/LRT": 0.041, "Jalan kaki/sepeda": 0.0}
+
 FAKTOR_MAKANAN = {"Daging sapi/kambing": 4.05, "Ayam": 1.04, "Ikan/seafood": 0.77,
                   "Telur (2 butir)": 0.50, "Nabati": 0.30}
+
 FAKTOR_LISTRIK = 0.87
 FAKTOR_LPG = 3.0
 FAKTOR_SAMPAH = 0.45
-RATA_NASIONAL = 6.3          # kg CO2 per orang per hari
-SERAPAN_POHON = 21 / 365     # kg CO2 per pohon per hari
-# nama kota: [PM2.5, PM10, SO2, CO, O3, NO2]
+RATA_NASIONAL = 6.3       
+SERAPAN_POHON = 21 / 365     
+
+#indeks data sesuai peraturan mentri KLH dan BPLH 2026
 KOTA = {
-    "Jakarta":       [45, 70, 20, 1500, 60, 45],
-    "Depok":         [38, 62, 15, 1200, 55, 35],
-    "Tangerang":     [42, 68, 18, 1400, 55, 40],
-    "Bogor":         [33, 55, 12, 1000, 50, 30],
-    "Bekasi":        [48, 75, 22, 1600, 60, 48],
-    "Pekanbaru":     [25, 40, 10,  900, 45, 20],
-    "Pontianak":     [20, 32,  8,  800, 40, 15],
-    "Palangka Raya": [15, 25,  6,  700, 35, 10],
+    "Jakarta":       [32.3,  55.0, 25.0, 1400, 40.0, 45.0],  
+    "Depok":         [37.4,  45.7, 52.3, 1367, 33.6, 51.9], 
+    "Tangerang":     [62.0,  73.0, 30.0, 1500, 42.0, 48.0], 
+    "Bogor":         [19.0,  36.0, 15.0, 1000, 30.0, 28.0], 
+    "Bekasi":        [45.0,  68.0, 35.0, 1600, 45.0, 50.0], 
+    "Pekanbaru":     [100.8, 145.0, 20.0, 2200, 38.0, 25.0],
+    "Pontianak":     [374.5, 420.0, 25.0, 4500, 40.0, 30.0], 
+    "Palangka Raya": [316.8, 395.0, 28.0, 6800, 42.0, 35.0], 
 }
 FILE_RIWAYAT = "riwayat_aqi.json"

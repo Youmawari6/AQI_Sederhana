@@ -1,4 +1,4 @@
-"""Fungsi bantu input dan tampilan."""
+# Tampilan awal menu perintah
 from inti.hitung import cari_kategori, hitung_ispu
 from inti.riwayat import simpan_riwayat
 
