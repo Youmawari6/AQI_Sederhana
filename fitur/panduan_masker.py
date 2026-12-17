@@ -5,7 +5,7 @@ from inti.tampilan import input_angka
 JUDUL = "Panduan kesehatan & masker"
 
 
-def jalankan():
+def jalankan(): #input
     print("\n== 3. PANDUAN KESEHATAN & MASKER ==")
     ispu = input_angka("Nilai ISPU (0-500):", 0, 500)
     _, nama, dampak, masker = cari_kategori(ispu)
